@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AtomicXCoreBinary",
-            url: "https://liteav.sdk.qcloud.com/app/tuikit/download/release/5.4/AtomicXCore_iOS_5.4.2.138_SDK.zip",
-            checksum: "80b5c9a57b37d105252819fbf9b0d0355099ffeb6d142585d59ad20a61ef5a83"
+            url: "https://liteav.sdk.qcloud.com/app/tuikit/download/release/5.4/AtomicXCore_iOS_5.4.3.145_SDK.zip",
+            checksum: "be707e96f3605070b81a1a4e64b44caae21e9c9a7d6684bc110f830cb1acdaca"
         ),
         .target(
             name: "AtomicXCoreDeps",
