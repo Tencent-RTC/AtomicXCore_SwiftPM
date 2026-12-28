@@ -1,0 +1,42 @@
+{
+  "originHash" : "a3be70396a6f72337b0d0e645fa8392492f659d5b5c3302866f4739a8efb692d",
+  "pins" : [
+    {
+      "identity" : "atomicxcore_swiftpm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Tencent-RTC/AtomicXCore_SwiftPM.git",
+      "state" : {
+        "revision" : "2f8147c44fe048dac5befd546a189edf6fe62339",
+        "version" : "5.4.0"
+      }
+    },
+    {
+      "identity" : "chat_sdk_swiftpm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Tencent-RTC/Chat_SDK_SwiftPM.git",
+      "state" : {
+        "revision" : "04b3bab4666740a9f70d75054bb3572e1e4fd506",
+        "version" : "9.1.7834"
+      }
+    },
+    {
+      "identity" : "professional_swiftpm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Tencent-RTC/Professional_SwiftPM.git",
+      "state" : {
+        "revision" : "c6e44383ba2b301d8c0f6fb6ded8df81c2d4d841",
+        "version" : "13.6.21659"
+      }
+    },
+    {
+      "identity" : "snapkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SnapKit/SnapKit.git",
+      "state" : {
+        "revision" : "e27a338a03a5f388de759da63f9baf7988ed9e00",
+        "version" : "6.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
